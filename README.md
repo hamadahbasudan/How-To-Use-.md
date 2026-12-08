@@ -4,7 +4,7 @@ A beginner-friendly Windows desktop app for learning Markdown (`.md`) through sh
 
 ## Download for Windows
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows%20.exe-0078D4?logo=windows&logoColor=white)](https://github.com/YOUR-USERNAME/Markdown-Academy/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20.exe-0078D4?logo=windows&logoColor=white)](https://github.com/hamadahbasudan/How-To-Use-.md/releases)
 
 The button opens the latest GitHub Release, where `MarkdownAcademy.exe` will be available. **Replace `YOUR-USERNAME` in this link with your GitHub username** after creating the repository.
 
