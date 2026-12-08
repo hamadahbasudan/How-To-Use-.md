@@ -53,46 +53,6 @@ py -m pip install pyinstaller
 py -m PyInstaller --noconfirm --clean --onefile --windowed --name MarkdownAcademy main.py
 ```
 
-## Publishing a downloadable EXE
-
-This repository includes a GitHub Actions workflow at `.github/workflows/build-release.yml`.
-
-After uploading the project to GitHub:
-
-1. Edit the download button link above and replace `YOUR-USERNAME` with your GitHub username. Keep `Markdown-Academy` if that is your repository name; otherwise, change it to your repository name.
-2. Create and push a version tag from your project folder:
-
-   ```bash
-   git tag v1.0.0
-   git push origin v1.0.0
-   ```
-
-3. Open your repository's **Actions** tab and wait for the workflow named **Build and publish Windows app** to finish.
-4. Open **Releases** in your repository. The workflow creates a release and attaches `MarkdownAcademy.exe`.
-5. The README's **Download for Windows** button will then take visitors to the latest release.
-
-For later versions, use a new tag such as `v1.0.1` or `v1.1.0`.
-
-## Run from source
-
-Open Command Prompt in the project folder and run:
-
-```bat
-py main.py
-```
-
-## Project files
-
-```text
-Markdown_Academy/
-├── .github/
-│   └── workflows/
-│       └── build-release.yml
-├── main.py
-├── BUILD_EXE_ON_WINDOWS.bat
-├── README.md
-└── README.txt
-```
 
 ## Current limitations
 
