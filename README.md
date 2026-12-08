@@ -8,8 +8,6 @@ A beginner-friendly Windows desktop app for learning Markdown (`.md`) through sh
 
 The button opens the latest GitHub Release, where `MarkdownAcademy.exe` will be available. **Replace `YOUR-USERNAME` in this link with your GitHub username** after creating the repository.
 
-> The `.exe` is not included in this source-code download. GitHub Actions can build it and attach it to a Release when you publish a version tag; see [Publishing a downloadable EXE](#publishing-a-downloadable-exe).
-
 ## Features
 
 - **Guided lessons** covering Markdown basics, headings, text formatting, lists, links, images, code blocks, quotes, tables, and README files.
